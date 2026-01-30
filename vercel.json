@@ -1,0 +1,10 @@
+{
+  "installCommand": "cd frontend && npm ci",
+  "buildCommand": "cd frontend && node node_modules/react-scripts/bin/react-scripts.js build",
+  "outputDirectory": "frontend/build",
+  "env": {
+    "CI": "false",
+    "DISABLE_ESLINT_PLUGIN": "true",
+    "NODE_OPTIONS": "--max-old-space-size=4096"
+  }
+}

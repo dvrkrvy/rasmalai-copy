@@ -1,0 +1,25 @@
+{
+  "name": "dpis",
+  "version": "1.0.0",
+  "description": "Digital Psychological Intervention System - Mental Health Support Platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm install && npm run build"
+  },
+  "keywords": [
+    "mental-health",
+    "counseling",
+    "anxiety",
+    "depression",
+    "wellness"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
